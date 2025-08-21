@@ -1,0 +1,16 @@
+*Uploading to Git for first time*
+
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+git branch -M main
+git push -u origin main
+
+* Pushing to git after it
+
+git init
+git remote set-url origin https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+git add .
+git commit -m "Your commit message here"
+git push -u origin main "else" git push -u origin main --force
